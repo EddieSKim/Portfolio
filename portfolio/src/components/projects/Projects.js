@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import styles from "./projects.module.css";
 import { motion, useAnimation, useInView } from "framer-motion";
 import TechChip from "../techChip/techChip";
