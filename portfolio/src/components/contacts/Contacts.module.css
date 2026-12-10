@@ -8,9 +8,14 @@
 }
 
 .contactSection a:hover,
-.contactSection a:focus {
-    color: #4f8f1e;
-    transition: all 0.2s ease-in-out;
+.contactSection a:focus-visible {
+    color: #28796b;
+    background-color: transparent;
+}
+
+.contactSection a {
+    color: #171717;
+    transition: color 0.2s ease-in-out;
 }
 
 .contactSection {
@@ -44,7 +49,7 @@
 }
 
 @media screen and (max-width: 500px) {
-    .contactHeader{
+    .contactHeader {
         font-size: 3rem;
     }
 
