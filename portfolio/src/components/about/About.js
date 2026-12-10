@@ -1,8 +1,6 @@
 import React, { useEffect, useRef } from "react";
-import { Grid } from "@mui/material";
 import styles from "./About.module.css";
 import { motion, useAnimation, useInView } from "framer-motion";
-import Certificates from "./certification";
 import TechChip from "../techChip/techChip";
 import LayersOutlinedIcon from "@mui/icons-material/LayersOutlined";
 import AccessibilityNewOutlinedIcon from "@mui/icons-material/AccessibilityNewOutlined";
@@ -187,7 +185,17 @@ function About() {
                         </div>
                     </div>
                 </div>
-                <div className={styles.toolkitSection}>
+                <motion.div
+                    className={styles.toolkitSection}
+                    ref={ref}
+                    variants={{
+                        hidden: { opacity: 0, y: 100 },
+                        visible: { opacity: 1, y: 0 },
+                    }}
+                    initial="hidden"
+                    animate={mainControls}
+                    transition={{ duration: 0.75, delay: 0.5 }}
+                >
                     <h3 className={styles.toolkitTitle}>Technical Toolkit</h3>
                     <p className={styles.toolkitDescription}>
                         A collection of technologies and tools I've worked with
@@ -226,7 +234,7 @@ function About() {
                             );
                         })}
                     </div>
-                </div>
+                </motion.div>
             </motion.div>
         </div>
     );
