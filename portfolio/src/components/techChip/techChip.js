@@ -11,8 +11,9 @@ function TechChip({ props }) {
                 border: "1px solid rgb(185, 185, 185)",
                 minWidth: "100px",
                 margin: "0.5vw",
-            }} >
-        </Chip>
+                fontFamily: "Nunito, sans serif",
+            }}
+        ></Chip>
     );
 }
 

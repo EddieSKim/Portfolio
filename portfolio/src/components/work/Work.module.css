@@ -1,7 +1,6 @@
 .workSection {
     width: 100%;
     display: flex;
-    min-height: 60vh;
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
@@ -9,11 +8,11 @@
     flex-shrink: 1;
     flex-basis: auto;
     background-color: #f5f5dc;
+    font-family: "Nunito", sans-serif;
 }
 
 .workTitle {
     position: relative;
-    font-family: "Nunito", sans-serif;
     margin-top: 5vh;
     font-size: 2.5rem;
 }
@@ -24,23 +23,98 @@
     min-height: 300px;
 }
 
+.companyTabs {
+    flex-shrink: 0;
+}
+
+.companyTabs .companyTab {
+    color: #626257;
+    font-size: clamp(0.875rem, 1vw, 1.25rem);
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    text-transform: none;
+    white-space: nowrap;
+    transition: color 0.2s ease-in-out;
+}
+
+.companyTabs .companyTab:hover {
+    color: #28796b;
+}
+
+.companyTabs .companyTab:global(.Mui-selected) {
+    color: #28796b;
+    font-weight: 700;
+}
+
+.companyTabs :global(.MuiTabs-indicator) {
+    background-color: #28796b;
+    width: 5px;
+    border-radius: 3px;
+}
+
 .experienceCtn {
     padding-left: 2vw;
     padding-right: 2vw;
-    color: black;
 }
 
-.experienceInfo,
+.experienceWrapper {
+    border-top: 1px solid #d4d4c4;
+}
+
 .experienceTitle {
-    font-family: "Nunito Sans", sans-serif;
+    font-size: 1.75rem;
+    margin: 0;
 }
 
 .experienceInfo {
-    font-size: 1rem;
+    font-size: 1.25rem;
+    margin: 0 0 2rem 0;
+}
+
+.experienceDescription {
+    font-size: 1.25rem;
+    color: #626257;
+}
+
+.experienceHighlights {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.highlightsTitle {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.experienceHighlight {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border-left: 3px solid #28796b;
+    padding-left: 1.25rem;
+}
+
+.experienceHighlight h5 {
+    font-size: clamp(1.1rem, 1vw, 1.5rem);
+    font-weight: 700;
+    margin: 0;
+}
+
+.experienceHighlight p {
+    font-size: clamp(1rem, 0.85vw, 1.25rem);
+    line-height: 1.7;
+    color: #626257;
+    margin: 0;
 }
 
 .techCtn {
     margin-bottom: 2vh;
+}
+
+.techTitle {
+    font-size: 1.5rem;
 }
 
 .experienceDescription {

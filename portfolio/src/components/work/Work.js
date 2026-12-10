@@ -49,28 +49,20 @@ function Work() {
                 transition={{ duration: 0.75, delay: 0.25 }}
             >
                 <Tabs
-                    TabIndicatorProps={{
-                        style: { backgroundColor: "#2B3A3D", width: "5px" },
-                    }}
+                    className={styles.companyTabs}
                     textColor="inherit"
                     orientation={smallMediaScreen ? "horizontal" : "vertical"}
+                    variant={smallMediaScreen ? "scrollable" : "standard"}
+                    scrollButtons={false}
                     value={tabValue}
                     onChange={handleTabChange}
+                    aria-label="Work experience"
                 >
                     {workData.workExperience.map((experience, index) => (
                         <Tab
-                            key={index}
-                            label={
-                                <span
-                                    style={{
-                                        color: "#2B3A3D",
-                                        fontSize: "1.1rem",
-                                        fontFamily: "Nunito, sans serif",
-                                    }}
-                                >
-                                    {experience.company}
-                                </span>
-                            }
+                            key={experience.company}
+                            className={styles.companyTab}
+                            label={experience.company}
                         />
                     ))}
                 </Tabs>
@@ -87,16 +79,29 @@ function Work() {
                                 <div className={styles.experienceDescription}>
                                     {experience.description.overview}
                                 </div>
-                                <div>Highlights Include:</div>
-                                <div className={styles.experienceInfo}>
-                                    <ul>
-                                        {experience.description.highlights.map(
-                                            (highlight, index) => (
-                                                <li key={index}>{highlight}</li>
-                                            ),
-                                        )}
-                                    </ul>
-                                    <h4>Technologies & Tools</h4>
+                                <div className={styles.experienceHighlights}>
+                                    <h4 className={styles.highlightsTitle}>
+                                        Highlights
+                                    </h4>
+
+                                    {experience.description.highlights.map(
+                                        (highlight) => (
+                                            <div
+                                                key={highlight.title}
+                                                className={
+                                                    styles.experienceHighlight
+                                                }
+                                            >
+                                                <h5>{highlight.title}</h5>
+                                                <p>{highlight.description}</p>
+                                            </div>
+                                        ),
+                                    )}
+                                </div>
+                                <div className={styles.experienceWrapper}>
+                                    <h4 className={styles.techTitle}>
+                                        Technologies & Tools
+                                    </h4>
                                     <div className={styles.techCtn}>
                                         {experience.tech.map((tech, index) => {
                                             return (

@@ -5,26 +5,42 @@
             "title": "Junior Software Developer",
             "date": "May 2026 - December 2026",
             "description": {
-                "overview": "At Vidyard, I worked across the dashboard, video player, and shared component library, developing full-stack features using Ruby on Rails, Vue, TypeScript, GraphQL, and MySQL. Within two months of joining, I took ownership of a customer-requested AI video disclosure feature, working across the development lifecycle from technical investigation to production rollout.",
+                "overview": "At Vidyard, I contributed to an AI-powered video platform, working across the dashboard, video player, customer-facing applications, and shared component library. Within two months of joining, I took ownership of a customer-requested feature, gaining experience across the entire development lifecycle from technical investigation to production release.",
                 "highlights": [
-                    "Leading the end-to-end development of an AI video disclosure feature, spanning backend configuration, administrative settings, and video player integration.",
-                    "Delivering a feature adopted by the requesting customer by the day after launch.",
-                    "Contributing to a company-wide brand refresh across customer-facing applications, notification emails, and shared UI components.",
-                    "Improving video player accessibility by introducing configurable language support across 23 languages and validating screen reader behavior.",
-                    "Investigating production issues and improving monitoring through Datadog.",
-                    "Leveraging Claude and Devin AI to support modern software development and code review workflows."
+                    {
+                        "title": "End-to-End Feature Ownership",
+                        "description": "Led the development of an AI video disclosure feature, connecting persistent account settings, backend logic, administrative interfaces, and video player functionality. Coordinated phased delivery with Product, Design, and Legal, with the requesting customer adopting the feature by the day after launch."
+                    },
+                    {
+                        "title": "Company-Wide Brand Refresh",
+                        "description": "Contributed to a multi-phase brand refresh across the dashboard, video player, sharing pages, partner applications, browser extension, and notification emails. Migrated legacy styling to standardized design tokens and enhanced reusable UI components to improve consistency and maintainability."
+                    },
+                    {
+                        "title": "Accessibility & Internationalization",
+                        "description": "Improved video player accessibility across 23 languages by propagating user-selected language settings to embedded players, dynamically setting HTML language attributes, and validating screen reader behavior."
+                    },
+                    {
+                        "title": "Production Reliability",
+                        "description": "Investigated production issues, analyzed application logs, and refined Datadog monitoring. Identified the root cause of false-positive AI disclosure alerts and adjusted monitoring configurations accordingly."
+                    },
+                    {
+                        "title": "AI-Assisted Engineering",
+                        "description": "Leveraged Claude for implementation, debugging, and codebase exploration, while incorporating Devin AI feedback into code reviews to support development and code quality."
+                    }
                 ]
             },
             "tech": [
-                "Ruby on Rails",
                 "Vue.js",
                 "TypeScript",
+                "JavaScript",
+                "Ruby on Rails",
                 "GraphQL",
                 "MySQL",
                 "SCSS",
                 "LaunchDarkly",
                 "Datadog",
-                "Claude AI",
+                "Stylelint",
+                "Claude",
                 "Devin AI"
             ]
         },
@@ -33,23 +49,39 @@
             "title": "Junior Product Developer",
             "date": "April 2024 - July 2025",
             "description": {
-                "overview": "At Traction Rec, I worked on building a brand new feature on the company product, Payment App, used by 10+ organizations, replacing a legacy version. I developed core features using Apex, Lightning Web Components (LWC), and SOQL, collaborating closely with designers, QA, and stakeholders to ship production ready code.",
+                "overview": "At Traction Rec, I contributed to a Salesforce-based CRM platform serving nonprofit and community organizations. My primary focus was developing a new Payment App to replace a legacy solution, collaborating with Product, Design, QA, and fellow developers to deliver full-stack features used by over 10 organizations.",
                 "highlights": [
-                    "Spearheading the Account Credits and Default Payment Method features to align with customer workflows",
-                    "Assisted in reducing open support cases from 180+ to under 150 as part of a company wide quality initiative",
-                    "Debugging and resolving customer specific issues to improve overall product reliability and trust",
-                    "During internal R&D days, I built and released two enhancements to an internal developer tool that improved usability for our dev team"
+                    {
+                        "title": "End-to-End Feature Development",
+                        "description": "Owned the development of Account Credits and Default Payment Method functionality, implementing backend business logic and customer-facing interfaces aligned with organizational workflows."
+                    },
+                    {
+                        "title": "Product Reliability",
+                        "description": "Investigated customer-reported production issues through log analysis and root cause investigation, contributing to a company-wide quality initiative that reduced open support cases by approximately 15%."
+                    },
+                    {
+                        "title": "Automated Testing",
+                        "description": "Developed and maintained automated Apex unit tests with over 85% code coverage for backend features, helping prevent regressions and support reliable production releases."
+                    },
+                    {
+                        "title": "Developer Experience",
+                        "description": "Designed, developed, and released two enhancements to an internal developer tool during company R&D days, improving usability and supporting more efficient engineering workflows."
+                    }
                 ]
             },
             "tech": [
                 "JavaScript",
+                "TypeScript",
                 "HTML",
                 "CSS",
                 "Apex",
-                "Lightning Web Component",
+                "Lightning Web Components",
                 "Salesforce",
                 "SOQL",
-                "Jira"
+                "Jira",
+                "Git",
+                "Jenkins",
+                "GitHub Actions"
             ]
         },
         {
@@ -57,21 +89,35 @@
             "title": "Software Developer Co-op",
             "date": "August 2021 - August 2022",
             "description": {
-                "overview": "At SkipTheDishes, I worked on maintaining and improving the Courier Portal, enhancing the user experience for the couriers using the application.",
+                "overview": "During my year-long co-op at SkipTheDishes, I contributed to the development and maintenance of the Courier Portal and an internal React component library. I gained hands-on experience working within production codebases, collaborating with experienced engineers, and delivering improvements to customer-facing software.",
                 "highlights": [
-                    "Developed, maintained, and shipped production code for the Courier Portal",
-                    "Revised and shipped Jet Pie project to include a new feature on a text input component",
-                    "Replaced the pre-existing payment api to the new payment solution api and sped up loading time by seconds"
+                    {
+                        "title": "Reusable Component Development",
+                        "description": "Enhanced Jet Pie, an internal React component library, by implementing error message functionality for a reusable text input component."
+                    },
+                    {
+                        "title": "API Integration & Performance",
+                        "description": "Migrated the Courier Portal from a legacy payment API to a new payment solution, handling integration requirements and reducing load times by approximately one second."
+                    },
+                    {
+                        "title": "Software Quality",
+                        "description": "Conducted exploratory testing following a framework migration, identifying and documenting over 15 defects to support production readiness."
+                    },
+                    {
+                        "title": "Collaborative Development",
+                        "description": "Participated in peer code reviews across frontend and backend codebases, contributing feedback and developing an understanding of professional engineering practices."
+                    }
                 ]
             },
             "tech": [
                 "JavaScript",
                 "TypeScript",
                 "Java",
+                "React",
                 "HTML",
                 "CSS",
-                "React",
-                "REST APIs"
+                "REST APIs",
+                "Git"
             ]
         }
     ]
