@@ -6,76 +6,200 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    flex-grow: 1;
-    flex-shrink: 1;
-    flex-basis: auto;
-    padding-bottom: 2vw;
-    padding-top: 2vw;
+    padding: 4rem 0;
+    font-family: "Nunito", sans-serif;
 }
 
 .aboutTitle {
     font-size: 2.5rem;
-    font-family: 'Nunito', sans-serif;
+    margin-bottom: 3rem;
 }
 
 .contentBody {
-    width: 50%;
+    display: flex;
+    flex-direction: column;
+    width: 65%;
+    max-width: 1800px;
+    margin-inline: auto;
 }
 
-.profileImg {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.skillsTitle {
-    font-family: 'Nunito', sans-serif;
-}
-
-.skillIcon {
-    margin: 1vw;
+.aboutContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 4rem;
+    width: 100%;
 }
 
 .bodyText {
-    font-size: 1.2rem;
-    font-family: "Nunito Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    min-width: 0;
+    gap: 1.5rem;
+    font-size: clamp(1rem, 1vw, 1.5rem);
+}
+
+.bodyText p {
+    margin: 0;
+}
+
+.aboutHighlights {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-width: 0;
+}
+
+.highlightCard {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+
+    background-color: #f5f5dc;
+    border: 1px solid #d4d4c4;
+    border-radius: 16px;
+    padding: clamp(1.25rem, 1.4vw, 2rem);
+
+    transition:
+        border-color 0.2s ease-in-out,
+        transform 0.2s ease-in-out;
+}
+
+.highlightCard:hover {
+    border-color: #28796b;
+    transform: translateY(-3px);
+}
+
+.highlightCard .highlightIcon {
+    font-size: clamp(2rem, 2.24vw, 3.5rem);
+    color: #28796b;
+    flex-shrink: 0;
+}
+
+.highlightContent h4 {
+    font-size: clamp(1.2rem, 1.12vw, 1.75rem);
+    margin: 0 0 0.5rem;
+}
+
+.highlightContent p {
+    font-size: clamp(1rem, 0.84vw, 1.3125rem);
+    line-height: 1.5;
+    margin: 0;
+}
+
+.toolkitSection {
+    width: 100%;
+    margin-top: 4rem;
+    padding-top: 3rem;
+    border-top: 1px solid #d4d4c4;
+}
+
+.toolkitTitle {
+    font-size: clamp(1.75rem, 1.6vw, 2.5rem);
+    text-align: center;
+}
+
+.toolkitDescription {
+    font-size: clamp(1rem, 1vw, 1.25rem);
+    text-align: center;
+    color: #626257;
+    margin: 0.75rem 0 3rem;
+}
+
+.toolkitWrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    column-gap: 4rem;
+    row-gap: 2.5rem;
+}
+
+.toolkitCategory {
+    flex: 0 1 calc(50% - 2rem);
+    min-width: 0;
+}
+
+.categoryHeading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    color: #28796b;
+}
+
+.categoryHeading h4 {
+    font-size: clamp(1.25rem, 1.2vw, 1.75rem);
+    font-weight: 700;
+    margin: 0;
+}
+
+.categoryHeading .categoryIcon {
+    font-size: clamp(1.5rem, 1.4vw, 2.25rem);
+}
+
+.toolkitChips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
 }
 
 @media screen and (max-width: 920px) {
-    .aboutTitle {
-        font-size: 3vmax;
+    .contentBody {
+        width: 90%;
+    }
+
+    .aboutContent {
+        flex-direction: column;
+        gap: 2rem;
     }
 
     .bodyText {
         font-size: 1rem;
+    }
+
+    .aboutHighlights {
+        flex: auto;
+        width: 100%;
     }
 }
 
-@media screen and (max-width: 700px) {
-    .aboutTitle {
-        font-size: 3vmax;
+@media screen and (max-width: 920px) {
+    .toolkitWrapper {
+        column-gap: 2rem;
+        row-gap: 2rem;
     }
 
-    .bodyText {
-        font-size: 1rem;
+    .toolkitCategory {
+        flex-basis: calc(50% - 1rem);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .toolkitCategory {
+        flex-basis: 100%;
+    }
+
+    .toolkitSection {
+        margin-top: 2rem;
+        padding-top: 2rem;
+    }
+
+    .toolkitDescription {
+        margin-bottom: 2rem;
     }
 }
 
 @media screen and (max-width: 500px) {
     .aboutSection {
-        min-height: 100vh;
-        padding-bottom: 5vh;
+        padding: 3rem 0;
     }
 
     .aboutTitle {
-        font-size: 2.5rem;
-    }
-
-    .contentBody {
-        width: 80%;
-    }
-
-    .body-text {
-        font-size: 1rem;
+        font-size: 2rem;
+        margin-bottom: 2rem;
     }
 }

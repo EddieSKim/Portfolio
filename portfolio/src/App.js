@@ -6,7 +6,6 @@ import About from "./components/about/About";
 import Contacts from "./components/contacts/Contacts";
 import Work from "./components/work/Work";
 import Footer from "./components/footer/Footer";
-import Socials from "./components/socials/Socials";
 import Loader from "./components/loader/Loader";
 import LandingPage from "./components/landing/LandingPage";
 import { Analytics } from "@vercel/analytics/react";
@@ -31,7 +30,6 @@ function App() {
                 <Loader />
             ) : (
                 <div>
-                    <Socials />
                     <div className="container">
                         <NavBar />
                         <LandingPage />

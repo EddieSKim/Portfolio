@@ -1,50 +1,97 @@
 import React, { useEffect, useRef } from "react";
 import { Grid } from "@mui/material";
 import styles from "./About.module.css";
-import { motion, useAnimation, useInView } from 'framer-motion';
+import { motion, useAnimation, useInView } from "framer-motion";
 import Certificates from "./certification";
 import TechChip from "../techChip/techChip";
+import LayersOutlinedIcon from "@mui/icons-material/LayersOutlined";
+import AccessibilityNewOutlinedIcon from "@mui/icons-material/AccessibilityNewOutlined";
+import LightbulbOutlinedIcon from "@mui/icons-material/LightbulbOutlined";
+import TerminalOutlinedIcon from "@mui/icons-material/TerminalOutlined";
+import CodeOutlinedIcon from "@mui/icons-material/CodeOutlined";
+import StorageOutlinedIcon from "@mui/icons-material/StorageOutlined";
+import BuildOutlinedIcon from "@mui/icons-material/BuildOutlined";
+import AutoAwesomeOutlinedIcon from "@mui/icons-material/AutoAwesomeOutlined";
 
-const skills = [
-    "Javascript",
-    "Typescript",
-    "HTML",
-    "CSS",
-    "React",
-    "Next.js",
-    "Python",
-    "Java",
-    "C++",
-    "MySQL",
-    "SOQL",
-    "Apex",
-    "Lightning Web Component",
-    "Salesforce"
-
-]
-
-const certificateList = [
+const aboutHighlights = [
     {
-        name: "Meta: Introduction to Front-End Development",
-        date: "01, 08, 2024",
-        provider: "Coursera",
+        icon: LayersOutlinedIcon,
+        title: "Full-stack mindset",
+        description:
+            "Connecting thoughtful interfaces with reliable backend systems.",
     },
     {
-        name: "IBM: Developing Back-End Apps with Node.js and Express",
-        date: "01, 06, 2024",
-        provider: "Coursera",
+        icon: AccessibilityNewOutlinedIcon,
+        title: "User-focused engineering",
+        description:
+            "Building intuitive, accessible experiences with real users in mind.",
     },
     {
-        name: "Responsive Web Design",
-        date: "09, 27, 2023",
-        provider: "Freecodecamp",
+        icon: LightbulbOutlinedIcon,
+        title: "Continuous learning",
+        description:
+            "Embracing new challenges, technologies, and better ways to build.",
     },
     {
-        name: "JavaScript Algorithms and Data Structures",
-        date: "06, 15, 2023",
-        provider: "Freecodecamp",
-    }
-]
+        icon: TerminalOutlinedIcon,
+        title: "End-to-end ownership",
+        description:
+            "Taking ideas from technical investigation to production release.",
+    },
+];
+
+const technicalToolkit = [
+    {
+        title: "Frontend",
+        icon: CodeOutlinedIcon,
+        technologies: [
+            "JavaScript",
+            "TypeScript",
+            "Vue.js",
+            "React",
+            "Next.js",
+            "LWC",
+            "HTML",
+            "CSS",
+            "SCSS",
+            "Material UI",
+        ],
+    },
+    {
+        title: "Backend & Databases",
+        icon: StorageOutlinedIcon,
+        technologies: [
+            "Ruby on Rails",
+            "Java",
+            "Node.js",
+            "Express.js",
+            "GraphQL",
+            "REST APIs",
+            "MySQL",
+            "Apex",
+            "SOQL",
+        ],
+    },
+    {
+        title: "Engineering & Quality",
+        icon: BuildOutlinedIcon,
+        technologies: [
+            "Git",
+            "GitHub",
+            "Jira",
+            "Datadog",
+            "LaunchDarkly",
+            "Stylelint",
+            "Unit Testing",
+            "E2E Testing",
+        ],
+    },
+    {
+        title: "AI-Assisted Development",
+        icon: AutoAwesomeOutlinedIcon,
+        technologies: ["Claude", "Devin AI", "Cursor"],
+    },
+];
 
 function About() {
     const ref = useRef(null);
@@ -55,7 +102,7 @@ function About() {
         if (isInView) {
             mainControls.start("visible");
         }
-    }, [isInView, mainControls])
+    }, [isInView, mainControls]);
 
     return (
         <div className={styles.aboutSection} id="about">
@@ -69,9 +116,11 @@ function About() {
                 initial="hidden"
                 animate={mainControls}
                 transition={{ duration: 0.5 }}
-            >About Me
+            >
+                About Me
             </motion.h2>
-            <motion.div ref={ref}
+            <motion.div
+                ref={ref}
                 className={styles.contentBody}
                 variants={{
                     hidden: { opacity: 0, y: 100 },
@@ -79,62 +128,106 @@ function About() {
                 }}
                 initial="hidden"
                 animate={mainControls}
-                transition={{ duration: 0.75, delay: 0.25 }}>
-                <div className={styles.bodyText}>
-                    <p>
-                        Hi, I’m Eddie Kim, a curious and driven software developer with a passion for building practical solutions that make life easier for users and teams alike.
-                    </p>
-                    <p>
-                        I recently worked as a Junior Product Developer at Traction Rec, where I contributed to the development of a new Salesforce based Payment App used by many nonprofit organizations. 
-                        From designing core features in Apex, Lightning Web Components, and SOQL to debugging customer specific issues, I thrive in full stack environments where problem solving and clean code come together.
-                    </p>
-                    <p>
-                        Before that, I interned at SkipTheDishes, where I gained hands on experience working with React, improving internal tools, and testing mission critical systems.
-                    </p>
-                    <p>
-                        If you're seeking a motivated and versatile software developer, let's connect! I'm excited to explore how my skills and passion align with
-                        opportunities in the world of technology.
-                    </p>
-                    <h4 className={styles.skillsTitle}>Technologies I'm familiar with:</h4>
-                    <div className={styles.skillsWrapper}>
-                        {
-                            skills.map((skill, index) => {
-                                return (
-                                    <TechChip key={index} props={{ tech: skill, backColor: "#f5f5dc" }} />
-                                );
-                            })
-                        }
+                transition={{ duration: 0.75, delay: 0.25 }}
+            >
+                <div className={styles.aboutContent}>
+                    <div className={styles.bodyText}>
+                        <p>
+                            I'm a full-stack software developer based in
+                            Calgary, Alberta, who enjoys understanding how
+                            things work and finding ways to make them better.
+                        </p>
+                        <p>
+                            Working across different products and engineering
+                            teams has given me a broad perspective on software
+                            development. From building reusable components to
+                            delivering full-stack features, I've learned to
+                            approach problems with both the end user and the
+                            underlying system in mind. I particularly enjoy
+                            taking an idea and seeing it evolve into something
+                            people actually use.
+                        </p>
+                        <p>
+                            What excites me about software development is that
+                            there's always something new to learn. I enjoy
+                            tackling unfamiliar problems, exploring different
+                            solutions, and collaborating with others to build
+                            software that is intuitive, accessible, and
+                            maintainable.
+                        </p>
+                        <p>
+                            I believe becoming a better developer isn't just
+                            about learning more technologies. It's about asking
+                            better questions, making thoughtful decisions, and
+                            continuously improving how we build software.
+                        </p>
                     </div>
-                    <motion.div
-                        ref={ref}
-                        variants={{
-                            hidden: { opacity: 0, y: 100 },
-                            visible: { opacity: 1, y: 0 },
-                        }}
-                        initial="hidden"
-                        animate={mainControls}
-                        transition={{ duration: 0.5, delay: 0.5 }}>
-                        <h4 className={styles.skillsTitle}>Continuous Learning & Professional Development</h4>
-                        <Grid
-                            alignItems="center"
-                            justifyContent="center"
-                            container
-                            rowSpacing={2}
-                        >
-                            {
-                                certificateList.map((certificate, index) => {
-                                    return (
-                                        <Grid key={index} xs={16} sm={16} md={16} lg={16} xl={4}>
-                                            <Certificates props={certificate} />
-                                        </Grid>
-                                    );
-                                })
-                            }
-                        </Grid>
-                    </motion.div>
+                    <div>
+                        <div className={styles.aboutHighlights}>
+                            {aboutHighlights.map((highlight) => {
+                                const HighlightIcon = highlight.icon;
+
+                                return (
+                                    <div
+                                        key={highlight.title}
+                                        className={styles.highlightCard}
+                                    >
+                                        <HighlightIcon
+                                            className={styles.highlightIcon}
+                                        />
+                                        <div
+                                            className={styles.highlightContent}
+                                        >
+                                            <h4>{highlight.title}</h4>
+                                            <p>{highlight.description}</p>
+                                        </div>
+                                    </div>
+                                );
+                            })}
+                        </div>
+                    </div>
+                </div>
+                <div className={styles.toolkitSection}>
+                    <h3 className={styles.toolkitTitle}>Technical Toolkit</h3>
+                    <p className={styles.toolkitDescription}>
+                        A collection of technologies and tools I've worked with
+                        throughout my professional and personal development
+                        journey.
+                    </p>
+
+                    <div className={styles.toolkitWrapper}>
+                        {technicalToolkit.map((category) => {
+                            const CategoryIcon = category.icon;
+
+                            return (
+                                <div
+                                    key={category.title}
+                                    className={styles.toolkitCategory}
+                                >
+                                    <div className={styles.categoryHeading}>
+                                        <CategoryIcon
+                                            className={styles.categoryIcon}
+                                        />
+                                        <h4>{category.title}</h4>
+                                    </div>
+
+                                    <div className={styles.toolkitChips}>
+                                        {category.technologies.map((tech) => (
+                                            <TechChip
+                                                key={tech}
+                                                props={{
+                                                    tech: tech,
+                                                    backColor: "#f5f5dc",
+                                                }}
+                                            />
+                                        ))}
+                                    </div>
+                                </div>
+                            );
+                        })}
+                    </div>
                 </div>
             </motion.div>
-
         </div>
     );
 }
