@@ -1,8 +1,7 @@
 import React from "react";
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 
 function BannerLogo() {
-
     return (
         <>
             <svg
@@ -31,7 +30,9 @@ function BannerLogo() {
                         transition={{ duration: 0.25, delay: 0.25 }}
                         ease="easeInOut"
                     />
-                    <motion.path fill="#fff" d="M-298.779-2.5l4.33-2.5 8.66 5-4.33 2.5z"
+                    <motion.path
+                        fill="#fff"
+                        d="M-298.779-2.5l4.33-2.5 8.66 5-4.33 2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -39,8 +40,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-285.788 0v5l-4.33 2.5v-5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-285.788 0v5l-4.33 2.5v-5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -48,8 +52,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-285.788 5l4.33 2.5-4.33 2.5-4.33-2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-285.788 5l4.33 2.5-4.33 2.5-4.33-2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -57,8 +64,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-281.458 7.5v5l-4.33 2.5v-5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-281.458 7.5v5l-4.33 2.5v-5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -66,8 +76,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-281.458 12.5l4.33 2.5-4.33 2.5-4.33-2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-281.458 12.5l4.33 2.5-4.33 2.5-4.33-2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -75,8 +88,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-277.128 15v30l-4.33 2.5v-30z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-277.128 15v30l-4.33 2.5v-30z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -84,8 +100,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#ccc" d="M-290.119 52.5l4.33-2.5-4.33-2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#ccc"
+                        d="M-290.119 52.5l4.33-2.5-4.33-2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -93,8 +112,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#ccc" d="M-285.788 50l4.33-2.5-4.33-2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#ccc"
+                        d="M-285.788 50l4.33-2.5-4.33-2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -102,7 +124,8 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
+                        ease="easeInOut"
+                    />
                     <motion.path
                         fill="none"
                         d="M-294.449 10v30l4.33 2.5v-5l4.33 2.5V20l-4.33-2.5v-5z"
@@ -115,7 +138,9 @@ function BannerLogo() {
                         transition={{ duration: 0.25, delay: 0.25 }}
                         ease="easeInOut"
                     />
-                    <motion.path fill="#b3b3b3" d="M-294.449 40l4.33-2.5v5z"
+                    <motion.path
+                        fill="#b3b3b3"
+                        d="M-294.449 40l4.33-2.5v5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -123,8 +148,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#ccc" d="M-290.119 37.5v-25l-4.33-2.5v30z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#ccc"
+                        d="M-290.119 37.5v-25l-4.33-2.5v30z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -132,8 +160,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#ccc" d="M-290.119 37.5l4.33-2.5v5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#ccc"
+                        d="M-290.119 37.5l4.33-2.5v5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -141,7 +172,8 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.25 }}
-                        ease="easeInOut" />
+                        ease="easeInOut"
+                    />
                 </g>
                 <g
                     stroke="#000"
@@ -164,7 +196,9 @@ function BannerLogo() {
                         transition={{ duration: 0.25, delay: 0.5 }}
                         ease="easeInOut"
                     />
-                    <motion.path fill="#fff" d="M-272.798 12.5l4.33-2.5 8.66 5-4.33 2.5z"
+                    <motion.path
+                        fill="#fff"
+                        d="M-272.798 12.5l4.33-2.5 8.66 5-4.33 2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -172,8 +206,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-259.808 15v5l-4.33 2.5v-5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-259.808 15v5l-4.33 2.5v-5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -181,8 +218,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-259.808 20l4.33 2.5-4.33 2.5-4.33-2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-259.808 20l4.33 2.5-4.33 2.5-4.33-2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -190,8 +230,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-255.477 22.5v5l-4.33 2.5v-5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-255.477 22.5v5l-4.33 2.5v-5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -199,8 +242,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-255.477 27.5l4.33 2.5-4.33 2.5-4.33-2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-255.477 27.5l4.33 2.5-4.33 2.5-4.33-2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -208,8 +254,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-251.147 30v30l-4.33 2.5v-30z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-251.147 30v30l-4.33 2.5v-30z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -217,8 +266,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#ccc" d="M-264.138 67.5l4.33-2.5-4.33-2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#ccc"
+                        d="M-264.138 67.5l4.33-2.5-4.33-2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -226,8 +278,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#ccc" d="M-259.808 65l4.33-2.5-4.33-2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#ccc"
+                        d="M-259.808 65l4.33-2.5-4.33-2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -235,7 +290,8 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
+                        ease="easeInOut"
+                    />
                     <motion.path
                         fill="none"
                         d="M-268.468 25v30l4.33 2.5v-5l4.33 2.5V35l-4.33-2.5v-5z"
@@ -248,7 +304,9 @@ function BannerLogo() {
                         transition={{ duration: 0.25, delay: 0.5 }}
                         ease="easeInOut"
                     />
-                    <motion.path fill="#b3b3b3" d="M-268.468 55l4.33-2.5v5z"
+                    <motion.path
+                        fill="#b3b3b3"
+                        d="M-268.468 55l4.33-2.5v5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -256,8 +314,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#ccc" d="M-264.138 52.5v-25l-4.33-2.5v30z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#ccc"
+                        d="M-264.138 52.5v-25l-4.33-2.5v30z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -265,8 +326,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#ccc" d="M-264.138 52.5l4.33-2.5v5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#ccc"
+                        d="M-264.138 52.5l4.33-2.5v5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -274,7 +338,8 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.5 }}
-                        ease="easeInOut" />
+                        ease="easeInOut"
+                    />
                 </g>
                 <g
                     fill="#fff"
@@ -286,7 +351,8 @@ function BannerLogo() {
                     transform="translate(407.57 56.368)"
                 >
                     {/* Letter I */}
-                    <motion.path d="M-246.817 27.5v50l4.33 2.5V30z"
+                    <motion.path
+                        d="M-246.817 27.5v50l4.33 2.5V30z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -294,8 +360,10 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.75 }}
-                        ease="easeInOut" />
-                    <motion.path d="M-246.817 27.5l4.33-2.5 4.33 2.5-4.33 2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        d="M-246.817 27.5l4.33-2.5 4.33 2.5-4.33 2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -303,8 +371,10 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.75 }}
-                        ease="easeInOut" />
-                    <motion.path d="M-238.157 27.5v50l-4.33 2.5V30z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        d="M-238.157 27.5v50l-4.33 2.5V30z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -312,7 +382,8 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 0.75 }}
-                        ease="easeInOut" />
+                        ease="easeInOut"
+                    />
                 </g>
                 <g
                     stroke="#000"
@@ -323,7 +394,9 @@ function BannerLogo() {
                     transform="translate(407.57 56.368)"
                 >
                     {/* First Letter E */}
-                    <motion.path fill="#fff" d="M-324.76-17.5l4.33-2.5 17.321 10-4.33 2.5z"
+                    <motion.path
+                        fill="#fff"
+                        d="M-324.76-17.5l4.33-2.5 17.321 10-4.33 2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -331,8 +404,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-303.109-10V0l-4.33 2.5v-10z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-303.109-10V0l-4.33 2.5v-10z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -340,8 +416,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-307.439 12.5l4.33-2.5v10l-4.33 2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-307.439 12.5l4.33-2.5v10l-4.33 2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -349,8 +428,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-307.439 42.5l4.33-2.5V30l-4.33 2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-307.439 42.5l4.33-2.5V30l-4.33 2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -358,7 +440,8 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25 }}
-                        ease="easeInOut" />
+                        ease="easeInOut"
+                    />
                     <motion.path
                         fill="#fff"
                         d="M-324.76-17.5v50l17.321 10v-10l-12.99-7.5V15l12.99 7.5v-10l-12.99-7.5V-5l12.99 7.5v-10z"
@@ -407,7 +490,10 @@ function BannerLogo() {
                     {/* Bottom monitor frame */}
                     <g>
                         <path fill="none" d="M-147.308 70.74l8.731-5.027z" />
-                        <path fill="#fff" d="M-155.962 55.882l8.66 15v80l-8.66 5z" />
+                        <path
+                            fill="#fff"
+                            d="M-155.962 55.882l8.66 15v80l-8.66 5z"
+                        />
                         <path
                             fill="#ccc"
                             fillOpacity="1"
@@ -445,7 +531,8 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 1 }}
-                        ease="easeInOut"></motion.path>
+                        ease="easeInOut"
+                    ></motion.path>
                     <motion.path
                         fill="#fff"
                         d="M-212.176 42.5v10l-4.33 2.5V45z"
@@ -456,7 +543,8 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 1 }}
-                        ease="easeInOut"></motion.path>
+                        ease="easeInOut"
+                    ></motion.path>
                     <motion.path
                         fill="#fff"
                         d="M-216.506 65l4.33-2.5v10l-4.33 2.5z"
@@ -467,8 +555,11 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 1 }}
-                        ease="easeInOut" />
-                    <motion.path fill="#fff" d="M-216.506 95l4.33-2.5v-10l-4.33 2.5z"
+                        ease="easeInOut"
+                    />
+                    <motion.path
+                        fill="#fff"
+                        d="M-216.506 95l4.33-2.5v-10l-4.33 2.5z"
                         variants={{
                             hidden: { opacity: 0, x: 20 },
                             visible: { opacity: 1, x: 0 },
@@ -476,7 +567,8 @@ function BannerLogo() {
                         initial="hidden"
                         animate="visible"
                         transition={{ duration: 0.25, delay: 1 }}
-                        ease="easeInOut" />
+                        ease="easeInOut"
+                    />
                     <motion.path
                         fill="#fff"
                         d="M-233.827 35v50l17.32 10V85l-12.99-7.5v-10l12.99 7.5V65l-12.99-7.5v-10l12.99 7.5V45z"
@@ -575,54 +667,87 @@ function BannerLogo() {
                     strokeWidth="0.265"
                     transform="translate(407.297 54.881)"
                 >
-                    <path fill="#fff" d="M-242.487 125l-8.66 5 8.66 5 8.66-5z" />
+                    <path
+                        fill="#fff"
+                        d="M-242.487 125l-8.66 5 8.66 5 8.66-5z"
+                    />
                     <g>
-                        <path fill="#fff" d="M-346.41 65l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-346.41 65l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-355.07 70v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-336.018 71l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-336.018 71l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-344.678 76v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-325.626 77l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-325.626 77l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-334.286 82v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-315.233 83l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-315.233 83l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-323.893 88v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-304.84 89l-8.661 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-304.84 89l-8.661 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-313.501 94v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-294.449 95l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-294.449 95l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-303.109 100v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-284.056 101l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-284.056 101l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-292.717 106v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-273.664 107l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-273.664 107l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-282.324 112v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-263.272 113l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-263.272 113l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-271.932 118v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-252.88 119l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-252.88 119l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-261.54 124v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
@@ -631,58 +756,93 @@ function BannerLogo() {
                             fill="gray"
                             d="M-251.147 130v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-232.095 131l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-232.095 131l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-240.755 136v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-356.802 71l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-356.802 71l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-365.463 76v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-346.41 77l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-346.41 77l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-355.07 82v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        { /* letter E key */}
-                        <motion.path fill="#fff" d="M-336.018 83l-8.66 5 8.66 5 8.66-5z"
+                        {/* letter E key */}
+                        <motion.path
+                            fill="#fff"
+                            d="M-336.018 83l-8.66 5 8.66 5 8.66-5z"
                             animate={{ y: [0, 2, 0] }}
-                            transition={{ duration: 0.25, repeat: 1, repeatDelay: 0.75 }}
-                            ease="easeInOut" />
+                            transition={{
+                                duration: 0.25,
+                                repeat: 1,
+                                repeatDelay: 0.75,
+                            }}
+                            ease="easeInOut"
+                        />
                         <motion.path
                             fill="gray"
                             d="M-344.678 88v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                             animate={{ y: [0, 2, 0] }}
-                            transition={{ duration: 0.25, repeat: 1, repeatDelay: 0.75 }}
+                            transition={{
+                                duration: 0.25,
+                                repeat: 1,
+                                repeatDelay: 0.75,
+                            }}
                             ease="easeInOut"
                         />
-                        <path fill="#fff" d="M-325.626 89l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-325.626 89l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-334.286 94v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-315.233 95l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-315.233 95l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-323.893 100v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-304.84 101l-8.661 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-304.84 101l-8.661 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-313.501 106v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-294.449 107l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-294.449 107l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-303.109 112v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        { /* Letter I key */}
-                        <motion.path fill="#fff" d="M-284.056 113l-8.66 5 8.66 5 8.66-5z"
+                        {/* Letter I key */}
+                        <motion.path
+                            fill="#fff"
+                            d="M-284.056 113l-8.66 5 8.66 5 8.66-5z"
                             animate={{ y: [0, 2, 0] }}
                             transition={{ duration: 0.25, delay: 0.6 }}
-                            ease="easeInOut" />
+                            ease="easeInOut"
+                        />
                         <motion.path
                             fill="gray"
                             d="M-292.717 118v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
@@ -690,154 +850,249 @@ function BannerLogo() {
                             transition={{ duration: 0.25, delay: 0.6 }}
                             ease="easeInOut"
                         />
-                        <path fill="#fff" d="M-273.664 119l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-273.664 119l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-282.324 124v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-263.272 125l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-263.272 125l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-271.932 130v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-252.88 131l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-252.88 131l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-261.54 136v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-242.487 137l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-242.487 137l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-251.147 142v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-367.195 77l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-367.195 77l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-375.855 82v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-356.802 83l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-356.802 83l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-365.463 88v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        { /* Letter D key */}
-                        <motion.path fill="#fff" d="M-346.41 89l-8.66 5 8.66 5 8.66-5z"
+                        {/* Letter D key */}
+                        <motion.path
+                            fill="#fff"
+                            d="M-346.41 89l-8.66 5 8.66 5 8.66-5z"
                             animate={{ y: [0, 2, 0] }}
-                            transition={{ duration: 0.25, delay: 0.2, repeat: 1 }}
-                            ease="easeInOut" />
+                            transition={{
+                                duration: 0.25,
+                                delay: 0.2,
+                                repeat: 1,
+                            }}
+                            ease="easeInOut"
+                        />
                         <motion.path
                             fill="gray"
                             d="M-355.07 94v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                             animate={{ y: [0, 2, 0] }}
-                            transition={{ duration: 0.25, delay: 0.2, repeat: 1 }}
+                            transition={{
+                                duration: 0.25,
+                                delay: 0.2,
+                                repeat: 1,
+                            }}
                             ease="easeInOut"
                         />
-                        <path fill="#fff" d="M-336.018 95l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-336.018 95l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-344.678 100v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-325.626 101l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-325.626 101l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-334.286 106v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-315.233 107l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-315.233 107l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-323.893 112v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-304.84 113l-8.661 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-304.84 113l-8.661 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-313.501 118v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-294.449 119l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-294.449 119l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-303.109 124v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-284.056 125l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-284.056 125l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-292.717 130v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-273.664 131l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-273.664 131l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-282.324 136v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-263.272 137l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-263.272 137l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-271.932 142v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-252.88 143l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-252.88 143l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-261.54 148v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-377.587 83l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-377.587 83l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-386.247 88v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-367.195 89l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-367.195 89l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-375.855 94v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-356.802 95l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-356.802 95l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-365.463 100v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-346.41 101l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-346.41 101l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-355.07 106v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-336.018 107l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-336.018 107l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-344.678 112v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-325.626 113l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-325.626 113l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-334.286 118v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-315.233 119l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-315.233 119l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-323.893 124v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-304.84 125l-8.661 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-304.84 125l-8.661 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-313.501 130v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-294.449 131l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-294.449 131l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-303.109 136v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-284.056 137l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-284.056 137l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-292.717 142v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-273.664 143l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-273.664 143l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-282.324 148v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-263.272 149l-8.66 5 8.66 5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-263.272 149l-8.66 5 8.66 5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-271.932 154v1l8.66 5 8.66-5v-1l-8.66 5v1-1z"
                         />
-                        <path fill="#fff" d="M-346.41 113l-8.66 5 40.703 23.5 8.66-5z" />
+                        <path
+                            fill="#fff"
+                            d="M-346.41 113l-8.66 5 40.703 23.5 8.66-5z"
+                        />
                         <path
                             fill="gray"
                             d="M-355.07 118v1l40.703 23.5 8.66-5v-1l-8.66 5v1-1z"

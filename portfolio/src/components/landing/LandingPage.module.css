@@ -1,0 +1,151 @@
+.landingContainer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f5f5dc;
+    font-family: "Nunito", sans-serif;
+}
+
+.landingWrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    max-width: 1800px;
+    gap: 4rem;
+    margin-inline: auto;
+}
+
+.landingContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.landingImage {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+}
+
+.landingIntro {
+    font-size: clamp(1rem, 1.2vw, 1.5rem);
+    color: #28796b;
+}
+
+.landingHeadline {
+    font-size: clamp(2.5rem, 3.2vw, 5rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 1rem 0;
+}
+
+.landingProfTitle {
+    font-size: clamp(1.25rem, 1.6vw, 2rem);
+    margin-bottom: 1rem;
+}
+
+.landingLocation {
+    font-size: clamp(1rem, 1vw, 1.25rem);
+}
+
+.landingSocials {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.landingSocials a:hover,
+.landingSocials a:focus-visible {
+    color: #28796b;
+    background-color: transparent;
+}
+
+.landingSocials a {
+    color: #171717;
+    padding: 0;
+    transition: color 0.2s ease-in-out;
+}
+
+.landingContainer .discoverMore {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+
+    color: #28796b;
+    font-family: inherit;
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-transform: none;
+
+    transition: color 0.2s ease;
+}
+
+.discoverMore a:hover,
+.discoverMore a:focus {
+    color: #28796b;
+    transition: all 0.2s ease-in-out;
+}
+
+.discoverMore .discoverMoreIcon {
+    font-size: 2rem;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(5px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .discoverMore .discoverMoreIcon {
+        animation: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .landingContainer {
+        padding: 6rem 0 2rem;
+        box-sizing: border-box;
+    }
+
+    .landingWrapper {
+        flex-direction: column;
+        width: 90%;
+        gap: 2rem;
+    }
+
+    .landingContent {
+        align-items: center;
+        text-align: center;
+    }
+
+    .landingImage {
+        max-width: 350px;
+    }
+
+    .landingContainer .discoverMore {
+        position: static;
+        transform: none;
+        margin-top: 2rem;
+        font-size: 1rem;
+    }
+}
