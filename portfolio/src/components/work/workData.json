@@ -1,0 +1,78 @@
+{
+    "workExperience": [
+        {
+            "company": "Vidyard",
+            "title": "Junior Software Developer",
+            "date": "May 2026 - December 2026",
+            "description": {
+                "overview": "At Vidyard, I worked across the dashboard, video player, and shared component library, developing full-stack features using Ruby on Rails, Vue, TypeScript, GraphQL, and MySQL. Within two months of joining, I took ownership of a customer-requested AI video disclosure feature, working across the development lifecycle from technical investigation to production rollout.",
+                "highlights": [
+                    "Leading the end-to-end development of an AI video disclosure feature, spanning backend configuration, administrative settings, and video player integration.",
+                    "Delivering a feature adopted by the requesting customer by the day after launch.",
+                    "Contributing to a company-wide brand refresh across customer-facing applications, notification emails, and shared UI components.",
+                    "Improving video player accessibility by introducing configurable language support across 23 languages and validating screen reader behavior.",
+                    "Investigating production issues and improving monitoring through Datadog.",
+                    "Leveraging Claude and Devin AI to support modern software development and code review workflows."
+                ]
+            },
+            "tech": [
+                "Ruby on Rails",
+                "Vue.js",
+                "TypeScript",
+                "GraphQL",
+                "MySQL",
+                "SCSS",
+                "LaunchDarkly",
+                "Datadog",
+                "Claude AI",
+                "Devin AI"
+            ]
+        },
+        {
+            "company": "Traction Rec",
+            "title": "Junior Product Developer",
+            "date": "April 2024 - July 2025",
+            "description": {
+                "overview": "At Traction Rec, I worked on building a brand new feature on the company product, Payment App, used by 10+ organizations, replacing a legacy version. I developed core features using Apex, Lightning Web Components (LWC), and SOQL, collaborating closely with designers, QA, and stakeholders to ship production ready code.",
+                "highlights": [
+                    "Spearheading the Account Credits and Default Payment Method features to align with customer workflows",
+                    "Assisted in reducing open support cases from 180+ to under 150 as part of a company wide quality initiative",
+                    "Debugging and resolving customer specific issues to improve overall product reliability and trust",
+                    "During internal R&D days, I built and released two enhancements to an internal developer tool that improved usability for our dev team"
+                ]
+            },
+            "tech": [
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "Apex",
+                "Lightning Web Component",
+                "Salesforce",
+                "SOQL",
+                "Jira"
+            ]
+        },
+        {
+            "company": "SkipTheDishes",
+            "title": "Software Developer Co-op",
+            "date": "August 2021 - August 2022",
+            "description": {
+                "overview": "At SkipTheDishes, I worked on maintaining and improving the Courier Portal, enhancing the user experience for the couriers using the application.",
+                "highlights": [
+                    "Developed, maintained, and shipped production code for the Courier Portal",
+                    "Revised and shipped Jet Pie project to include a new feature on a text input component",
+                    "Replaced the pre-existing payment api to the new payment solution api and sped up loading time by seconds"
+                ]
+            },
+            "tech": [
+                "JavaScript",
+                "TypeScript",
+                "Java",
+                "HTML",
+                "CSS",
+                "React",
+                "REST APIs"
+            ]
+        }
+    ]
+}

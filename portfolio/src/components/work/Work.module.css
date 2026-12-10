@@ -4,7 +4,7 @@
     min-height: 60vh;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     flex-grow: 1;
     flex-shrink: 1;
     flex-basis: auto;
@@ -20,7 +20,7 @@
 
 .workWrapper {
     display: grid;
-    grid-template-columns: 150px 600px;
+    grid-template-columns: 10vw 55vw;
     min-height: 300px;
 }
 
@@ -30,7 +30,8 @@
     color: black;
 }
 
-.experienceInfo, .experienceTitle {
+.experienceInfo,
+.experienceTitle {
     font-family: "Nunito Sans", sans-serif;
 }
 
