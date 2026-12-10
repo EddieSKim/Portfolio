@@ -1,63 +1,110 @@
-.contactSection a,
-.contactSection a:visited,
-.contactSection a:hover,
-.contactSection a:active {
-    text-decoration-skip-ink: auto;
-    color: black;
-    transition: all 0.2s ease-in-out;
-}
-
-.contactSection a:hover,
-.contactSection a:focus-visible {
-    color: #28796b;
-    background-color: transparent;
-}
-
-.contactSection a {
-    color: #171717;
-    transition: color 0.2s ease-in-out;
-}
-
 .contactSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     width: 100%;
-    min-height: 50vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    flex-grow: 1;
-    flex-shrink: 1;
-    flex-basis: auto;
-    background-color: #f5f1dc;
-}
-
-.contactsWrapper {
-    max-width: 50%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-.contactHeader {
-    font-size: 2rem;
+    background-color: #f5f5dc;
     font-family: "Nunito", sans-serif;
 }
 
-.contactsContent {
-    font-family: "Nunito Sans", sans-serif;
+.contactsWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 80%;
+    max-width: 1800px;
+    min-height: 50vh;
+    padding: 5rem 0;
+    gap: 1.5rem;
+    box-sizing: border-box;
+    text-align: center;
 }
 
-@media screen and (max-width: 500px) {
-    .contactHeader {
-        font-size: 3rem;
-    }
+.contactHeader {
+    font-size: 2.5rem;
+    margin: 0 0 1rem;
+}
 
-    .contactSection {
-        min-height: 60vh;
-    }
+.contactHeadline {
+    font-size: clamp(1.75rem, 2vw, 3rem);
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0;
+}
 
+.contactsContent {
+    max-width: 750px;
+    font-size: clamp(1rem, 1vw, 1.25rem);
+    font-weight: 400;
+    line-height: 1.8;
+    color: #626257;
+    margin: 0;
+}
+
+.contactLocation svg {
+    color: #28796b;
+}
+
+.contactsWrapper .emailBtn {
+    background-color: #28796b;
+    color: #ffffff;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: none;
+    padding: 0.85rem 1.75rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.contactsWrapper .emailBtn:hover {
+    background-color: #1e5c51;
+}
+
+.contactSocials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.contactSocials .socialsBtn {
+    color: #28796b;
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.contactSocials .socialsBtn:hover {
+    color: #1e5c51;
+    transform: translateY(-3px);
+}
+
+@media screen and (max-width: 700px) {
     .contactsWrapper {
-        max-width: 80%;
+        width: 90%;
+        min-height: auto;
+        padding: 4rem 0;
+        gap: 1.25rem;
+    }
+
+    .contactHeader {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .contactHeadline {
+        font-size: 1.75rem;
+    }
+
+    .contactsContent {
+        font-size: 1rem;
+    }
+
+    .contactFooter {
+        width: 90%;
+        font-size: 0.8rem;
     }
 }

@@ -1,89 +1,107 @@
-import React, { useEffect, useRef } from "react";
-import { IconButton } from "@mui/material";
+import React from "react";
+import { Button, IconButton } from "@mui/material";
 import EmailIcon from "@mui/icons-material/Email";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import GitHubIcon from "@mui/icons-material/GitHub";
+import LocationOnOutlinedIcon from "@mui/icons-material/LocationOnOutlined";
+import { motion } from "framer-motion";
 import styles from "./Contacts.module.css";
-import { motion, useAnimation, useInView } from "framer-motion";
+
+const containerVariants = {
+    hidden: {},
+    visible: {
+        transition: {
+            staggerChildren: 0.15,
+        },
+    },
+};
+
+const itemVariants = {
+    hidden: {
+        opacity: 0,
+        y: 30,
+    },
+    visible: {
+        opacity: 1,
+        y: 0,
+        transition: {
+            duration: 0.5,
+        },
+    },
+};
 
 function Contacts() {
-    const ref = useRef(null);
-    const isInView = useInView(ref, { once: true });
-    const mainControls = useAnimation();
-
-    useEffect(() => {
-        if (isInView) {
-            mainControls.start("visible");
-        }
-    }, [isInView, mainControls]);
-
     return (
-        <div className={styles.contactSection} id="contacts">
-            <div className={styles.contactsWrapper}>
-                <motion.h3
+        <section className={styles.contactSection} id="contacts">
+            <motion.div
+                className={styles.contactsWrapper}
+                variants={containerVariants}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.2 }}
+            >
+                <motion.h2
                     className={styles.contactHeader}
-                    ref={ref}
-                    variants={{
-                        hidden: { opacity: 0, y: 100 },
-                        visible: { opacity: 1, y: 0 },
-                    }}
-                    initial="hidden"
-                    animate={mainControls}
-                    transition={{ duration: 0.5 }}
+                    variants={itemVariants}
                 >
                     Get In Touch
+                </motion.h2>
+
+                <motion.h3
+                    className={styles.contactHeadline}
+                    variants={itemVariants}
+                >
+                    Let's build something together.
                 </motion.h3>
+
                 <motion.p
                     className={styles.contactsContent}
-                    ref={ref}
-                    variants={{
-                        hidden: { opacity: 0, y: 75 },
-                        visible: { opacity: 1, y: 0 },
-                    }}
-                    initial="hidden"
-                    animate={mainControls}
-                    transition={{ duration: 0.5, delay: 0.25 }}
+                    variants={itemVariants}
                 >
-                    I am looking for new opportunities and will be excited to
-                    hear back from you. Also, feel free to reach out to say
-                    hello! &#128075;
+                    I'm currently exploring new software development
+                    opportunities and would love to connect. Whether you have an
+                    opportunity in mind or just want to say hello, feel free to
+                    reach out!
                 </motion.p>
+
+                <motion.div variants={itemVariants}>
+                    <Button
+                        variant="contained"
+                        disableElevation
+                        startIcon={<EmailIcon />}
+                        className={styles.emailBtn}
+                        href="mailto:eddie.s.kim11@gmail.com"
+                    >
+                        Say Hello
+                    </Button>
+                </motion.div>
+
                 <motion.div
-                    ref={ref}
-                    variants={{
-                        hidden: { opacity: 0, y: 75 },
-                        visible: { opacity: 1, y: 0 },
-                    }}
-                    initial="hidden"
-                    animate={mainControls}
-                    transition={{ duration: 0.5, delay: 0.3 }}
+                    className={styles.contactSocials}
+                    variants={itemVariants}
                 >
                     <IconButton
-                        sx={{ color: "black" }}
-                        className={styles.socialsBtn}
-                        href={`mailto:eddie.s.kim11@gmail.com`}
-                    >
-                        <EmailIcon fontSize="large" />
-                    </IconButton>
-                    <IconButton
-                        sx={{ color: "black" }}
                         href="https://www.linkedin.com/in/eddie-kim-0388231b5/"
                         target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn profile"
                         className={styles.socialsBtn}
                     >
                         <LinkedInIcon fontSize="large" />
                     </IconButton>
+
                     <IconButton
-                        sx={{ color: "black" }}
                         href="https://github.com/EddieSKim"
                         target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub profile"
                         className={styles.socialsBtn}
                     >
                         <GitHubIcon fontSize="large" />
                     </IconButton>
                 </motion.div>
-            </div>
-        </div>
+            </motion.div>
+        </section>
     );
 }
 
