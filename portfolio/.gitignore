@@ -24,3 +24,4 @@ yarn-error.log*
 
 # Vite production build
 /dist
+/build
