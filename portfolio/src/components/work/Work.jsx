@@ -7,7 +7,7 @@ import workData from "./workData.json";
 
 function Work() {
     const [tabValue, setTabValue] = useState(0);
-    const smallMediaScreen = useMediaQuery("(max-width: 500px)");
+    const smallMediaScreen = useMediaQuery("(max-width: 900px)");
     const ref = useRef(null);
     const isInView = useInView(ref, { once: true });
     const mainControls = useAnimation();

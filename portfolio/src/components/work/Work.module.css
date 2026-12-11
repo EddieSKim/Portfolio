@@ -19,12 +19,14 @@
 
 .workWrapper {
     display: grid;
-    grid-template-columns: 10vw 55vw;
+    grid-template-columns: minmax(160px, 10vw) minmax(0, 1fr);
+    width: 65%;
     min-height: 300px;
 }
 
 .companyTabs {
     flex-shrink: 0;
+    min-width: 0;
 }
 
 .companyTabs .companyTab {
@@ -53,6 +55,7 @@
 }
 
 .experienceCtn {
+    min-width: 0;
     padding-left: 2vw;
     padding-right: 2vw;
 }
@@ -122,10 +125,39 @@
     margin-bottom: 2vh;
 }
 
-@media screen and (max-width: 920px) {
+@media screen and (max-width: 900px) {
     .workSection {
         min-height: 100vh;
         width: 100%;
+    }
+
+    .workWrapper {
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        gap: 24px;
+    }
+
+    .companyTabs {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .companyTabs .companyTab {
+        flex-shrink: 0;
+        font-size: 0.9rem;
+        padding: 12px 16px;
+    }
+
+    .companyTabs :global(.MuiTabs-indicator) {
+        width: auto;
+        height: 3px;
+    }
+
+    .experienceCtn {
+        width: 100%;
+        padding: 0;
+        box-sizing: border-box;
     }
 
     .experienceInfo {
@@ -134,13 +166,20 @@
 }
 
 @media screen and (max-width: 500px) {
-    .workWrapper {
-        display: flex;
-        flex-direction: column;
-        width: 100vw;
+    .experienceTitle {
+        font-size: 1.5rem;
     }
 
     .experienceInfo {
         font-size: 13px;
+    }
+
+    .experienceDescription {
+        font-size: 1rem;
+    }
+
+    .companyTabs .companyTab {
+        font-size: 0.875rem;
+        padding: 12px;
     }
 }

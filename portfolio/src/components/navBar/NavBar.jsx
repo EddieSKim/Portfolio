@@ -1,201 +1,176 @@
 import { useState } from "react";
 import { Link } from "react-scroll";
+import {
+    AppBar,
+    Toolbar,
+    Drawer,
+    IconButton,
+    useMediaQuery,
+} from "@mui/material";
+
 import PortraitIcon from "@mui/icons-material/Portrait";
 import AssignmentIcon from "@mui/icons-material/Assignment";
 import PermContactCalendarIcon from "@mui/icons-material/PermContactCalendar";
 import LaptopIcon from "@mui/icons-material/Laptop";
-import {
-    Button,
-    useMediaQuery,
-    AppBar,
-    Toolbar,
-    Drawer,
-    Tooltip,
-} from "@mui/material";
 import MenuIcon from "@mui/icons-material/Menu";
+import CloseIcon from "@mui/icons-material/Close";
 import EmailIcon from "@mui/icons-material/Email";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import GitHubIcon from "@mui/icons-material/GitHub";
+
 import logoIcon from "../../images/logo.png";
 import styles from "./NavBar.module.css";
 
+const navItems = [
+    {
+        label: "About",
+        target: "about",
+        icon: PortraitIcon,
+    },
+    {
+        label: "Experience",
+        target: "work",
+        icon: LaptopIcon,
+    },
+    {
+        label: "Projects",
+        target: "projects",
+        icon: AssignmentIcon,
+    },
+    {
+        label: "Contact",
+        target: "contacts",
+        icon: PermContactCalendarIcon,
+    },
+];
+
 function NavBar() {
-    const smallMediaScreen = useMediaQuery("(max-width: 500px)");
+    const isMobile = useMediaQuery("(max-width: 700px)");
     const [navIsOpen, setNavIsOpen] = useState(false);
 
-    const handleNavOpen = () => {
-        setNavIsOpen(!navIsOpen);
-    };
-
-    const closeMenu = () => {
-        setNavIsOpen(false);
-    };
+    const openMenu = () => setNavIsOpen(true);
+    const closeMenu = () => setNavIsOpen(false);
 
     return (
         <>
-            <AppBar
-                position="fixed"
-                sx={{ backgroundColor: "black", zIndex: "5" }}
-            >
-                {!smallMediaScreen ? (
-                    <Toolbar className={styles.navContainer}>
-                        <Button sx={{ color: "white", marginRight: "auto" }}>
-                            <Link
-                                to="banner"
-                                smooth={true}
-                                duration={300}
-                                onClick={closeMenu}
-                            >
-                                <img
-                                    src={logoIcon}
-                                    alt="logo"
-                                    style={{ width: "50px" }}
-                                />
-                            </Link>
-                        </Button>
-                        <div className={styles.navWrapper}>
-                            <Tooltip title="About Me" placement="bottom">
-                                <Button sx={{ color: "white" }}>
-                                    <Link
-                                        to="about"
-                                        smooth={true}
-                                        duration={300}
-                                        onClick={closeMenu}
-                                    >
-                                        <PortraitIcon />
-                                    </Link>
-                                </Button>
-                            </Tooltip>
-                            <Tooltip title="Work Experience" placement="bottom">
-                                <Button sx={{ color: "white" }}>
-                                    <Link
-                                        to="work"
-                                        smooth={true}
-                                        duration={300}
-                                        onClick={closeMenu}
-                                    >
-                                        <LaptopIcon />
-                                    </Link>
-                                </Button>
-                            </Tooltip>
-                            <Tooltip title="Projects" placement="bottom">
-                                <Button sx={{ color: "white" }}>
-                                    <Link
-                                        to="projects"
-                                        smooth={true}
-                                        duration={300}
-                                        onClick={closeMenu}
-                                    >
-                                        <AssignmentIcon />
-                                    </Link>
-                                </Button>
-                            </Tooltip>
-                            <Tooltip title="Contacts" placement="bottom">
-                                <Button sx={{ color: "white" }}>
-                                    <Link
-                                        to="contacts"
-                                        smooth={true}
-                                        duration={300}
-                                        onClick={closeMenu}
-                                    >
-                                        <PermContactCalendarIcon />
-                                    </Link>
-                                </Button>
-                            </Tooltip>
-                        </div>
-                    </Toolbar>
-                ) : (
-                    <Toolbar className={styles.navToolbar}>
-                        <Button sx={{ color: "white", marginRight: "auto" }}>
-                            <Link
-                                to="banner"
-                                smooth={true}
-                                duration={300}
-                                onClick={closeMenu}
-                            >
-                                <img
-                                    src={logoIcon}
-                                    alt="logo"
-                                    style={{ width: "40px" }}
-                                />
-                            </Link>
-                        </Button>
-                        <Button sx={{ color: "white" }} onClick={handleNavOpen}>
+            <AppBar position="fixed" className={styles.navBar}>
+                <Toolbar disableGutters className={styles.navContainer}>
+                    <Link
+                        to="banner"
+                        smooth
+                        duration={300}
+                        className={styles.logoLink}
+                        onClick={closeMenu}
+                        href="#banner"
+                        aria-label="Go to homepage"
+                    >
+                        <img
+                            src={logoIcon}
+                            alt="Eddie Kim"
+                            className={styles.logo}
+                        />
+                    </Link>
+
+                    {isMobile ? (
+                        <IconButton
+                            className={styles.menuButton}
+                            onClick={openMenu}
+                            aria-label="Open navigation menu"
+                            aria-expanded={navIsOpen}
+                        >
                             <MenuIcon />
-                        </Button>
-                    </Toolbar>
-                )}
+                        </IconButton>
+                    ) : (
+                        <nav
+                            className={styles.navWrapper}
+                            aria-label="Main navigation"
+                        >
+                            {navItems.map(({ label, target }) => (
+                                <Link
+                                    key={target}
+                                    to={target}
+                                    href={`#${target}`}
+                                    smooth
+                                    duration={300}
+                                    offset={-64}
+                                    className={styles.navLink}
+                                >
+                                    {label}
+                                </Link>
+                            ))}
+                        </nav>
+                    )}
+                </Toolbar>
             </AppBar>
+
             <Drawer
-                PaperProps={{ sx: { width: "20vw" } }}
-                open={navIsOpen}
+                open={navIsOpen && isMobile}
                 anchor="right"
-                onClose={handleNavOpen}
+                onClose={closeMenu}
+                PaperProps={{
+                    className: styles.drawerPaper,
+                }}
             >
-                <Button
-                    sx={{ color: "black", width: "100%", marginTop: "4px" }}
-                >
-                    <Link
-                        to="about"
-                        smooth={true}
-                        duration={300}
+                <div className={styles.drawerHeader}>
+                    <span>Navigation</span>
+
+                    <IconButton
                         onClick={closeMenu}
+                        aria-label="Close navigation menu"
                     >
-                        <PortraitIcon />
-                    </Link>
-                </Button>
-                <Button sx={{ color: "black", width: "100%" }}>
-                    <Link
-                        to="work"
-                        smooth={true}
-                        duration={300}
-                        onClick={closeMenu}
-                    >
-                        <LaptopIcon />
-                    </Link>
-                </Button>
-                <Button sx={{ color: "black", width: "100%" }}>
-                    <Link
-                        to="projects"
-                        smooth={true}
-                        duration={300}
-                        onClick={closeMenu}
-                    >
-                        <AssignmentIcon />
-                    </Link>
-                </Button>
-                <Button sx={{ color: "black", width: "100%" }}>
-                    <Link
-                        to="contacts"
-                        smooth={true}
-                        duration={300}
-                        onClick={closeMenu}
-                    >
-                        <PermContactCalendarIcon />
-                    </Link>
-                </Button>
-                <Button
-                    sx={{ color: "black", marginTop: "auto" }}
-                    href={`mailto:eddie.s.kim11@gmail.com`}
+                        <CloseIcon />
+                    </IconButton>
+                </div>
+
+                <nav
+                    className={styles.drawerNav}
+                    aria-label="Mobile navigation"
                 >
-                    <EmailIcon fontSize="small" />
-                </Button>
-                <Button
-                    sx={{ color: "black" }}
-                    rel="noreferrer"
-                    href="https://www.linkedin.com/in/eddie-kim-0388231b5/"
-                    target="_blank"
-                >
-                    <LinkedInIcon fontSize="small" />
-                </Button>
-                <Button
-                    rel="noreferrer"
-                    sx={{ color: "black", marginBottom: "4px" }}
-                    href="https://github.com/EddieSKim"
-                    target="_blank"
-                >
-                    <GitHubIcon fontSize="small" />
-                </Button>
+                    {navItems.map(({ label, target, icon: Icon }) => (
+                        <Link
+                            key={target}
+                            to={target}
+                            href={`#${target}`}
+                            smooth
+                            spy
+                            duration={300}
+                            offset={-64}
+                            onClick={closeMenu}
+                            className={styles.drawerLink}
+                            activeClass={styles.activeDrawerLink}
+                        >
+                            <Icon fontSize="small" />
+                            <span>{label}</span>
+                        </Link>
+                    ))}
+                </nav>
+
+                <div className={styles.drawerSocials}>
+                    <IconButton
+                        href="mailto:eddie.s.kim11@gmail.com"
+                        aria-label="Email"
+                    >
+                        <EmailIcon />
+                    </IconButton>
+
+                    <IconButton
+                        href="https://www.linkedin.com/in/eddie-kim-0388231b5/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn"
+                    >
+                        <LinkedInIcon />
+                    </IconButton>
+
+                    <IconButton
+                        href="https://github.com/EddieSKim"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub"
+                    >
+                        <GitHubIcon />
+                    </IconButton>
+                </div>
             </Drawer>
         </>
     );

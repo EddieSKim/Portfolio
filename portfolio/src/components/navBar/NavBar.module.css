@@ -1,55 +1,167 @@
-.navContainer a,
-.navContainer a:visited,
-.navContainer a:hover,
-.navContainer a:active {
-    text-decoration-skip-ink: auto;
+.navBar.navBar {
+    background-color: #000000;
     color: #ffffff;
-    transition: all 0.2s ease-in-out;
+    z-index: 1100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
-.navContainer a:hover,
-.navContainer a:focus {
-    color: #4f8f1e;
-    transition: all 0.2s ease-in-out;
-}
-
-.navContainer {
-    margin: auto;
+.navContainer.navContainer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: black;
-    min-height: 2vh;
-    position: fixed;
     width: 100%;
-    box-shadow: 0px 1px 2px grey;
-    padding-top: 0.5vh;
+    max-width: none;
+    min-height: 72px;
+    padding: 0 48px;
+    box-sizing: border-box;
+}
+
+.logoLink {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.logo {
+    display: block;
+    width: 50px;
+    height: auto;
 }
 
 .navWrapper {
     display: flex;
-    flex-direction: row;
     align-items: center;
-    justify-content: center;
-    margin-right: 3vw;
+    gap: 40px;
 }
 
-.nav-icon {
-    color: white;
+.navLink {
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease;
 }
 
-.logo {
-    color: white;
+.navLink:hover {
+    color: #5cbfa9;
 }
 
-.ham-menu {
+.navLink::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #5cbfa9;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.2s ease;
+}
+
+.navLink:hover::after {
+    transform: scaleX(1);
+}
+
+.menuButton.menuButton {
+    color: #ffffff;
+}
+
+.menuButton:hover {
+    color: #5cbfa9;
+}
+
+.drawerPaper.drawerPaper {
+    width: min(280px, 85vw);
+    background-color: #ffffff;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.drawerHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e0e0d6;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.drawerNav {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    margin: 0;
+    gap: 8px;
+    margin-top: 24px;
 }
 
-.navToolbar {
+.drawerLink {
     display: flex;
-    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.drawerLink svg {
+    color: #28796b;
+}
+
+.drawerLink:hover {
+    background-color: #f5f5dc;
+    color: #28796b;
+}
+
+.drawerSocials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0d6;
+}
+
+.drawerSocials a {
+    color: #28796b;
+}
+
+.logoLink:focus-visible,
+.navLink:focus-visible,
+.drawerLink:focus-visible {
+    outline: 2px solid #5cbfa9;
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+@media (max-width: 700px) {
+    .navContainer.navContainer {
+        width: 100%;
+        min-height: 64px;
+        padding: 0 20px;
+    }
+
+    .logo {
+        width: 40px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navLink,
+    .navLink::after,
+    .drawerLink {
+        transition: none;
+    }
 }
