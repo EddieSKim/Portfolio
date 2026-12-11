@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect } from "react";
 import { Tabs, Tab, useMediaQuery } from "@mui/material";
 import { motion, useAnimation, useInView } from "framer-motion";
 import styles from "./Work.module.css";

@@ -1,5 +1,5 @@
 import "./App.css";
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import NavBar from "./components/navBar/NavBar";
 import Projects from "./components/projects/Projects";
 import About from "./components/about/About";
