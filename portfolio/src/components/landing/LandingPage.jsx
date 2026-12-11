@@ -1,4 +1,3 @@
-import React from "react";
 import BannerLogo from "./bannerLogo";
 import styles from "./LandingPage.module.css";
 import { Icon, IconButton, Button } from "@mui/material";

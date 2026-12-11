@@ -58,7 +58,7 @@ function Work() {
                     onChange={handleTabChange}
                     aria-label="Work experience"
                 >
-                    {workData.workExperience.map((experience, index) => (
+                    {workData.workExperience.map((experience) => (
                         <Tab
                             key={experience.company}
                             className={styles.companyTab}
