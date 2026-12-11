@@ -26,7 +26,6 @@
     }
 }
 
-
 .loader-container {
     position: relative;
     width: 100%;
@@ -36,70 +35,3 @@
     justify-content: center;
     align-items: center;
 }
-
-/* .loader-wrapper {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-
-.ball {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    background: white;
-    top: 40%;
-    animation: bounceBlock 2s infinite;
-}
-
-.box {
-    width: 100px;
-    height: 100px;
-    background-color: #fff;
-    border-radius: 10%;
-}
-
-.box:nth-child(1) {
-    background-color: white;
-    animation: bounceBlock 2s infinite;
-}
-
-.box:nth-child(2) {
-    background-color: red;
-    animation: bounceBlock 2s infinite;
-    animation-delay: 0.7s;
-}
-
-.box:nth-child(3) {
-    background-color: blue;
-    animation: bounceBlock 2s infinite;
-    animation-delay: 1.4s;
-}
-
-@keyframes bounceBlock {
-    0% {
-        transform: translateY(0px);
-    }
-
-    50% {
-        transform: translateY(-20px);
-    }
-
-    99% {
-        transform: translateY(0px);
-    }
-}
-
-@keyframes bounceBall {
-    0% {
-        transform: translateY(0px);
-    }
-
-    50% {
-        transform: translateY(-40px);
-    }
-
-    99% {
-        transform: translateY(0px);
-    }
-} */
